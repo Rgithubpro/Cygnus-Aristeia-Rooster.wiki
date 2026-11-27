@@ -8,7 +8,7 @@ Eén Vite + React 19 applicatie (PWA) met een Supabase-backend (Postgres, Auth, 
 ```
 Browser (React PWA)  ──RPC──►  Supabase Postgres-functies (security definer)
         │                           ▲
-        │ Web Push-abonnement        │ pg_cron elke minuut
+        │ Web Push-abonnement       │ pg_cron elke minuut
         ▼                           │
  Service worker  ◄── Web Push ── Edge Function "push"
 Cloudflare Worker: serveert dist/ (statische bestanden, SPA-fallback)
