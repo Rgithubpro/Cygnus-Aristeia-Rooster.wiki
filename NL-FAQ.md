@@ -1,6 +1,6 @@
 # Veelgestelde vragen
 
-🇬🇧 [[English|EN-FAQ]]
+🇬🇧 [English](EN-FAQ)
 
 **Kunnen leerlingen roosters van andere klassen zien?** Nee, alleen de onderdelen voor iedereen.
 
@@ -22,7 +22,7 @@
 
 **Kunnen klassen in verschillende groepen strijden?** Ja, met leagues.
 
-**Kan ik dit voor mijn eigen school gebruiken?** Ja, MIT. Zie [[NL-Dev-Texts-Branding]] en [[NL-Dev-Deployment]].
+**Kan ik dit voor mijn eigen school gebruiken?** Ja, MIT. Zie [Ontwikkelaars: teksten en huisstijl](NL-Dev-Texts-Branding) en [Ontwikkelaars: uitrollen (Cloudflare Workers)](NL-Dev-Deployment).
 
 **Is er een demo?** `supabase/seed-demo.sql` maakt `/k/demo` en `/k/demo2`; verwijderen met `delete from public.klassen where slug in ('demo','demo2');`.
 

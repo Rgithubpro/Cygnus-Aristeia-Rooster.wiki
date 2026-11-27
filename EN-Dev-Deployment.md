@@ -1,6 +1,6 @@
 # Developer: Deployment (Cloudflare Workers)
 
-🇳🇱 [[Nederlands|NL-Dev-Deployment]]
+🇳🇱 [Nederlands](NL-Dev-Deployment)
 
 `wrangler.jsonc` configures the Worker name, the `dist/` directory and single-page-app fallback.
 
@@ -27,4 +27,4 @@ Worker secrets are readable only by Worker code. This site is static, so nothing
 `.github/workflows/keep-alive.yml` calls `start_info` every three days. Add repository secrets `SUPABASE_URL` and `SUPABASE_KEY`. GitHub disables scheduled workflows after 60 days without repo activity; check the Actions tab.
 
 ## Make it your own (another school)
-Set variables, run `setup.sql`, change texts ([[EN-Dev-Texts-Branding]]), replace logo and icons, change `name` in `wrangler.jsonc` and `package.json`.
+Set variables, run `setup.sql`, change texts ([Developer: Texts and branding](EN-Dev-Texts-Branding)), replace logo and icons, change `name` in `wrangler.jsonc` and `package.json`.

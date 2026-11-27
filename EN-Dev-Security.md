@@ -1,6 +1,6 @@
 # Developer: Security model and privacy
 
-🇳🇱 [[Nederlands|NL-Dev-Security]]
+🇳🇱 [Nederlands](NL-Dev-Security)
 
 ## Keys
 The Supabase **publishable key is public by design**. It only says "I talk to this project"; what you can do depends on the database rules. Never commit a service-role/secret key (`sb_secret_...`). Secrets (`VAPID_PRIVATE_KEY`, `CRON_SECRET`, `VAPID_SUBJECT`) live in Supabase Edge Function secrets.

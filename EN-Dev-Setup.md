@@ -1,6 +1,6 @@
 # Developer: Setup
 
-🇳🇱 [[Nederlands|NL-Dev-Setup]]
+🇳🇱 [Nederlands](NL-Dev-Setup)
 
 ## 1. Local
 ```bash
@@ -42,4 +42,4 @@ Open `/root`, log in and enable 2FA under **Veiligheid**.
 The setup creates the public bucket `afbeeldingen` (images only, jpeg/png/webp, 5 MB). Upload rights per class are checked by database functions (`mag_uploaden`, `mag_verwijderen`, `upload_toegang`).
 
 ## 7. Next steps
-[[EN-Dev-Push]] (optional), [[EN-Dev-Deployment]].
+[Developer: Push notifications and cron](EN-Dev-Push) (optional), [Developer: Deployment (Cloudflare Workers)](EN-Dev-Deployment).

@@ -1,6 +1,6 @@
 # Activiteiten
 
-🇬🇧 [[English|EN-Admin-Activities]]
+🇬🇧 [English](EN-Admin-Activities)
 
 **Beheer → Activiteiten.** Het rooster van je klas.
 
@@ -41,7 +41,7 @@ Je kunt altijd aanpassen; leerlingen zien wijzigingen bij de volgende verversing
 Onder **Voor iedereen** staan onderdelen die Root maakte (opening, lunch, prijsuitreiking). Je kunt ze niet aanpassen; ze staan in elk rooster.
 
 ## Herinneringen
-Leerlingen met meldingen aan krijgen 5 minuten voor elke activiteit waaraan ze meedoen een herinnering. Jij hoeft niets te doen. Zie [[NL-Admin-Notifications]].
+Leerlingen met meldingen aan krijgen 5 minuten voor elke activiteit waaraan ze meedoen een herinnering. Jij hoeft niets te doen. Zie [Meldingen (beheerder)](NL-Admin-Notifications).
 
 ## Limiet
 Root bepaalt het maximum aantal activiteiten per klas (standaard 100). Bereik je het, dan meldt de app dat; vraag de organisatie het te verhogen.

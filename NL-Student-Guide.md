@@ -1,10 +1,10 @@
 # Gids voor leerlingen
 
-🇬🇧 [[English|EN-Student-Guide]]
+🇬🇧 [English](EN-Student-Guide)
 
 ## 1. Inloggen
 
-1. Open de **klaslink** (bijvoorbeeld `https://jouw-app/k/4g1`) of scan de **QR-code** van je mentor. Via de link is het best: dan krijgt de app bij installeren het icoon van je klas ([[Installeren|NL-Install-the-App]]).
+1. Open de **klaslink** (bijvoorbeeld `https://jouw-app/k/4g1`) of scan de **QR-code** van je mentor. Via de link is het best: dan krijgt de app bij installeren het icoon van je klas ([Installeren](NL-Install-the-App)).
 2. Open je de app zonder link, kies dan je klas bij **Klas** ("Kies je klas").
 3. Typ het **leerlingwachtwoord** bij **Wachtwoord** en druk op **Inloggen**.
 
@@ -95,4 +95,4 @@ De laatst geladen gegevens staan op je apparaat. Zonder internet zie je die, met
 
 - Je naam is alleen zichtbaar binnen je klas.
 - Alle leerlinggegevens worden 14 dagen na het einde van het evenement automatisch gewist.
-- Technische details: [[Beveiligingsmodel|NL-Dev-Security]].
+- Technische details: [Beveiligingsmodel](NL-Dev-Security).

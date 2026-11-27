@@ -1,6 +1,6 @@
 # Root: Klassen
 
-🇬🇧 [[English|EN-Root-Classes]]
+🇬🇧 [English](EN-Root-Classes)
 
 ## Een klas maken: **Nieuwe klas**
 | Veld | Betekenis |
@@ -24,7 +24,7 @@ Elke klas toont het aantal leerlingen, hoeveel er **gekoppeld** zijn, hoeveel me
 - **Nieuw leerlingwachtwoord** / **Nieuw beheerderswachtwoord**: maakt een nieuw wachtwoord, toont het één keer en **logt alle apparaten van die klas uit**.
 - **Alle apparaten uitloggen**: iedereen uitloggen zonder wachtwoorden te wijzigen.
 - **League**: de klas aan een league koppelen.
-- **Uiterlijk en klaspagina van deze klas (alles aanpassen)**: de volledige uiterlijk-editor voor deze klas ([[NL-Appearance-Overview]]).
+- **Uiterlijk en klaspagina van deze klas (alles aanpassen)**: de volledige uiterlijk-editor voor deze klas ([Uiterlijk: overzicht](NL-Appearance-Overview)).
 - **Leerlingen toevoegen**: namen plakken.
 - Lijsten met leerlingen en activiteiten (met aantal deelnemers).
 - **Klas verwijderen**: je moet de link-naam typen ter bevestiging. Dit verwijdert de klas definitief.

@@ -1,6 +1,6 @@
 # Limieten
 
-🇬🇧 [[English|EN-Limits]]
+🇬🇧 [English](EN-Limits)
 
 | Onderdeel | Limiet |
 | --- | --- |

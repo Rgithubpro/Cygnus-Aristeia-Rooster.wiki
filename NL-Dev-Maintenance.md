@@ -1,6 +1,6 @@
 # Ontwikkelaars: onderhoud en upgrades
 
-🇬🇧 [[English|EN-Dev-Maintenance]]
+🇬🇧 [English](EN-Dev-Maintenance)
 
 ## Databasewijzigingen
 - Voeg een nieuwe `migratie-vN.sql` toe; pas nooit een toegepaste migratie aan. Houd `setup.sql` bij voor nieuwe installaties.

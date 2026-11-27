@@ -1,6 +1,6 @@
 # Students (roster)
 
-🇳🇱 [[Nederlands|NL-Admin-Students]]
+🇳🇱 [Nederlands](NL-Admin-Students)
 
 **Beheer → Leerlingen.**
 
@@ -23,4 +23,4 @@ After logging in a student searches their name and confirms. The name is saved o
 Root sets the maximum number of students per class (default 60).
 
 ## Privacy
-Names are only visible inside the class. All students, linked devices, subscriptions and sessions are deleted automatically 14 days after the event ends (if the organizers set the end date and the cleanup job is installed). See [[EN-Root-Settings]].
+Names are only visible inside the class. All students, linked devices, subscriptions and sessions are deleted automatically 14 days after the event ends (if the organizers set the end date and the cleanup job is installed). See [Root: Instellingen](EN-Root-Settings).

@@ -1,6 +1,6 @@
 # Appearance: Colors and style
 
-🇳🇱 [[Nederlands|NL-Appearance-Colors-Style]]
+🇳🇱 [Nederlands](NL-Appearance-Colors-Style)
 
 ## Kleuren tab
 

@@ -1,6 +1,6 @@
 # Aan de slag als klassenbeheerder
 
-🇬🇧 [[English|EN-Admin-Getting-Started]]
+🇬🇧 [English](EN-Admin-Getting-Started)
 
 Een beheerder regelt **alles voor één klas**: activiteiten, leerlingen, berichten, meldingen en het volledige uiterlijk van de app voor die klas. Andere klassen kun je niet aanpassen.
 
@@ -22,12 +22,12 @@ Wachtwoorden worden **maar één keer** getoond bij het aanmaken van de klas. Kw
 | Tab | Waarvoor | Pagina |
 | --- | --- | --- |
 | **Hulp** | Ingebouwde snelstart in vijf stappen en link naar deze wiki | hieronder |
-| **Activiteiten** | Het rooster van je klas, plus sjablonen van de organisatie | [[Activiteiten|NL-Admin-Activities]] |
-| **Leerlingen** | De namenlijst van je klas | [[Leerlingen|NL-Admin-Students]] |
-| **Dagberichten** | Eén korte regel bovenaan elke dag | [[Dagberichten en Info|NL-Admin-Messages]] |
-| **Info** | Nieuwsberichten met optionele foto | [[Dagberichten en Info|NL-Admin-Messages]] |
-| **Meldingen** | Pushmelding naar je klas | [[Meldingen|NL-Admin-Notifications]] |
-| **Uiterlijk** | Kleuren, logo, app-icoon, klaspagina en meer | [[Uiterlijk: overzicht|NL-Appearance-Overview]] |
+| **Activiteiten** | Het rooster van je klas, plus sjablonen van de organisatie | [Activiteiten](NL-Admin-Activities) |
+| **Leerlingen** | De namenlijst van je klas | [Leerlingen](NL-Admin-Students) |
+| **Dagberichten** | Eén korte regel bovenaan elke dag | [Dagberichten en Info](NL-Admin-Messages) |
+| **Info** | Nieuwsberichten met optionele foto | [Dagberichten en Info](NL-Admin-Messages) |
+| **Meldingen** | Pushmelding naar je klas | [Meldingen](NL-Admin-Notifications) |
+| **Uiterlijk** | Kleuren, logo, app-icoon, klaspagina en meer | [Uiterlijk: overzicht](NL-Appearance-Overview) |
 
 Onder elk tabblad staat een **💡** hint van één regel; tik om meer uitleg te openen. Onderaan Beheer laadt **↻ Vernieuwen** de gegevens opnieuw.
 
@@ -41,9 +41,9 @@ Opent als eerste de allereerste keer dat je Beheer opent. Vijf stappen, elk met 
 Onderaan staat een verwijzing naar **⚙️ Instellingen** (technisch rapport) en **📖 Meer uitleg op de wiki** (deze wiki, alleen zichtbaar als de organisatie de wikilink heeft ingesteld).
 
 ## Aanbevolen volgorde voor je eerste sessie
-1. Leerlingen toevoegen ([[NL-Admin-Students]]).
-2. Activiteiten maken, eventueel vanuit een sjabloon ([[NL-Admin-Activities]]).
-3. Uiterlijk maken en **het app-icoon afmaken voordat leerlingen installeren** ([[NL-Appearance-Identity]]).
+1. Leerlingen toevoegen ([Leerlingen (namenlijst)](NL-Admin-Students)).
+2. Activiteiten maken, eventueel vanuit een sjabloon ([Activiteiten](NL-Admin-Activities)).
+3. Uiterlijk maken en **het app-icoon afmaken voordat leerlingen installeren** ([Uiterlijk: identiteit en app-icoon](NL-Appearance-Identity)).
 4. Link of QR-code en leerlingwachtwoord delen.
 5. Leerlingen vragen de app te installeren en meldingen aan te zetten.
 

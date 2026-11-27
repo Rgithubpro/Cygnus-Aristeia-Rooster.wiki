@@ -1,6 +1,6 @@
 # Klaspagina
 
-🇬🇧 [[English|EN-Class-Page]]
+🇬🇧 [English](EN-Class-Page)
 
 Bouw je eigen pagina met blokken. Leerlingen zien hem in het tabblad **Onze klas** (hernoem hem bij Tabs; je moet het tabblad daar eerst aanzetten).
 

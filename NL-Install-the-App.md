@@ -1,6 +1,6 @@
 # De app installeren
 
-🇬🇧 [[English|EN-Install-the-App]]
+🇬🇧 [English](EN-Install-the-App)
 
 Aristeia is een Progressive Web App (PWA). Je hebt geen app store nodig.
 

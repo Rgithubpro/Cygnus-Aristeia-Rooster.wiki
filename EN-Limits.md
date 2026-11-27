@@ -1,6 +1,6 @@
 # Limits
 
-🇳🇱 [[Nederlands|NL-Limits]]
+🇳🇱 [Nederlands](NL-Limits)
 
 | Thing | Limit |
 | --- | --- |

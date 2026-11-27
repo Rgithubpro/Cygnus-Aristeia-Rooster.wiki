@@ -1,6 +1,6 @@
 # Getting started as class admin
 
-🇳🇱 [[Nederlands|NL-Admin-Getting-Started]]
+🇳🇱 [Nederlands](NL-Admin-Getting-Started)
 
 A class admin (beheerder) controls **everything about one class**: activities, students, messages, notifications and the complete look of the app for that class. You cannot change other classes.
 
@@ -22,12 +22,12 @@ Passwords are shown **only once** when a class is created. Lost? A Root organize
 | Tab | Purpose | Page |
 | --- | --- | --- |
 | **Hulp** | Built-in quick start in five steps and a link to this wiki | below |
-| **Activiteiten** | Your class schedule, plus organizer templates | [[Activities|EN-Admin-Activities]] |
-| **Leerlingen** | The roster of your class | [[Students|EN-Admin-Students]] |
-| **Dagberichten** | One short line on top of each day | [[Day messages and Info|EN-Admin-Messages]] |
-| **Info** | News posts with optional picture | [[Day messages and Info|EN-Admin-Messages]] |
-| **Meldingen** | Push notification to your class | [[Notifications|EN-Admin-Notifications]] |
-| **Uiterlijk** | Colors, logo, app icon, class page and more | [[Appearance overview|EN-Appearance-Overview]] |
+| **Activiteiten** | Your class schedule, plus organizer templates | [Activities](EN-Admin-Activities) |
+| **Leerlingen** | The roster of your class | [Students](EN-Admin-Students) |
+| **Dagberichten** | One short line on top of each day | [Day messages and Info](EN-Admin-Messages) |
+| **Info** | News posts with optional picture | [Day messages and Info](EN-Admin-Messages) |
+| **Meldingen** | Push notification to your class | [Notifications](EN-Admin-Notifications) |
+| **Uiterlijk** | Colors, logo, app icon, class page and more | [Appearance overview](EN-Appearance-Overview) |
 
 Under every tab a **💡** hint explains it in one line; tap to unfold more. At the bottom of Beheer **↻ Vernieuwen** reloads the data.
 
@@ -41,9 +41,9 @@ Opens first the very first time you enter Beheer. It contains five steps, each w
 At the bottom it points to **⚙️ Instellingen** (technical report) and **📖 Meer uitleg op de wiki** (this wiki, shown only when the organizers configured the wiki link).
 
 ## Recommended order for your first session
-1. Add students ([[EN-Admin-Students]]).
-2. Add activities, maybe from an organizer template ([[EN-Admin-Activities]]).
-3. Make the look and **finish the app icon before students install** ([[EN-Appearance-Identity]]).
+1. Add students ([Students (roster)](EN-Admin-Students)).
+2. Add activities, maybe from an organizer template ([Activities](EN-Admin-Activities)).
+3. Make the look and **finish the app icon before students install** ([Appearance: Identity and app icon](EN-Appearance-Identity)).
 4. Share link or QR code and the student password.
 5. Ask students to install the app and turn on notifications.
 

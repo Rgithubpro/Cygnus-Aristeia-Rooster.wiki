@@ -1,6 +1,6 @@
 # Root: Sjablonen (templates)
 
-🇳🇱 [[Nederlands|NL-Root-Templates]]
+🇳🇱 [Nederlands](NL-Root-Templates)
 
 Example schedules or loose parts that class admins can copy to their class.
 
@@ -14,4 +14,4 @@ Example schedules or loose parts that class admins can copy to their class.
 **+ Onderdeel** adds a part: day, times, title, location, description, color, emoji. **Bewerken** changes it; deleting a part asks for confirmation ("Al gekopieerde activiteiten blijven bestaan"). **Naam en klassen** edits the template itself; the whole template can be deleted.
 
 ## How classes use them
-In **Beheer → Activiteiten** the admin sees the box **📋 Voorbeeldroosters van de organisatie**, picks parts and optionally puts all their students in them. Parts are copied; later changes to the template do not affect copies. See [[EN-Admin-Activities]].
+In **Beheer → Activiteiten** the admin sees the box **📋 Voorbeeldroosters van de organisatie**, picks parts and optionally puts all their students in them. Parts are copied; later changes to the template do not affect copies. See [Activities](EN-Admin-Activities).

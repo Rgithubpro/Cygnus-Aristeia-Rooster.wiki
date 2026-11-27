@@ -1,6 +1,6 @@
 # Meldingen voor leerlingen
 
-🇬🇧 [[English|EN-Student-Notifications]]
+🇬🇧 [English](EN-Student-Notifications)
 
 ## Wat krijg je
 - Een herinnering **5 minuten voor elke activiteit van jou**, ook als de app gesloten is.
@@ -9,7 +9,7 @@
 Zonder meldingen mis je dit makkelijk. Daarom staat belangrijk nieuws ook onder **Info**.
 
 ## Aanzetten
-1. Installeer eerst de app (**verplicht op iPhone/iPad**, zie [[Installeren|NL-Install-the-App]]).
+1. Installeer eerst de app (**verplicht op iPhone/iPad**, zie [Installeren](NL-Install-the-App)).
 2. Log in en kies je naam.
 3. Accepteer **🔔 Meldingen aanzetten?** (**Ja, zet meldingen aan**), of ga naar **⚙️ Instellingen → 🔔 Meldingen → Meldingen aanzetten**.
 4. Sta meldingen toe in de pop-up van je browser of telefoon.
@@ -31,4 +31,4 @@ Zonder meldingen mis je dit makkelijk. Daarom staat belangrijk nieuws ook onder 
 Eén naam kan aan meerdere apparaten gekoppeld zijn; ze krijgen allemaal de melding.
 
 ## Werkt het niet?
-Zie [[Problemen oplossen|NL-Troubleshooting]].
+Zie [Problemen oplossen](NL-Troubleshooting).

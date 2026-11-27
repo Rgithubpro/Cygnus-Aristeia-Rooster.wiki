@@ -1,6 +1,6 @@
 # Root: Stand en leagues
 
-🇬🇧 [[English|EN-Root-Standings]]
+🇬🇧 [English](EN-Root-Standings)
 
 Klassen strijden **binnen hun league**; meestal zijn er ongeveer drie leagues (bijvoorbeeld verschillende leerjaren). Alles blijft verborgen voor leerlingen tot jij het vrijgeeft, en de database dwingt dat af.
 

@@ -1,6 +1,6 @@
 # Uiterlijk: identiteit en app-icoon
 
-🇬🇧 [[English|EN-Appearance-Identity]]
+🇬🇧 [English](EN-Appearance-Identity)
 
 ## Tab Identiteit
 

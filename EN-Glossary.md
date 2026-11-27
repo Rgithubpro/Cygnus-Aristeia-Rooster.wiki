@@ -1,6 +1,6 @@
 # Glossary Dutch - English
 
-🇳🇱 [[Nederlands|NL-Glossary]]
+🇳🇱 [Nederlands](NL-Glossary)
 
 | Dutch | English |
 | --- | --- |

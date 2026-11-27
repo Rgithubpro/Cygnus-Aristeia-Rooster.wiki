@@ -1,6 +1,6 @@
 # Activities
 
-🇳🇱 [[Nederlands|NL-Admin-Activities]]
+🇳🇱 [Nederlands](NL-Admin-Activities)
 
 **Beheer → Activiteiten.** This is the schedule of your class.
 
@@ -41,7 +41,7 @@ You can change activities at any time; students see changes on their next refres
 Under **Voor iedereen** you see programme items that Root made (opening, lunch, prize giving). You cannot edit them. They appear in every schedule.
 
 ## Reminders
-Students with notifications on get a reminder 5 minutes before each activity they take part in. You do not have to do anything. See [[EN-Admin-Notifications]].
+Students with notifications on get a reminder 5 minutes before each activity they take part in. You do not have to do anything. See [Notifications (class admin)](EN-Admin-Notifications).
 
 ## Limits
 Root sets a maximum number of activities per class (default 100). If you reach it, the app says so; ask the organizers to raise it.

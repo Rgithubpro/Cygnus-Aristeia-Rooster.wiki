@@ -1,6 +1,6 @@
 # Ontwikkelaars: uitrollen (Cloudflare Workers)
 
-🇬🇧 [[English|EN-Dev-Deployment]]
+🇬🇧 [English](EN-Dev-Deployment)
 
 `wrangler.jsonc` stelt de Worker-naam, de map `dist/` en de single-page-app-fallback in.
 
@@ -27,4 +27,4 @@ Worker-secrets zijn alleen leesbaar voor Worker-code. Deze site is statisch, dus
 `.github/workflows/keep-alive.yml` roept elke drie dagen `start_info` aan. Voeg repository-secrets `SUPABASE_URL` en `SUPABASE_KEY` toe. GitHub zet geplande workflows uit na 60 dagen zonder activiteit; controleer het tabblad Actions.
 
 ## Voor een andere school
-Zet variabelen, voer `setup.sql` uit, pas teksten aan ([[NL-Dev-Texts-Branding]]), vervang logo en iconen, wijzig `name` in `wrangler.jsonc` en `package.json`.
+Zet variabelen, voer `setup.sql` uit, pas teksten aan ([Ontwikkelaars: teksten en huisstijl](NL-Dev-Texts-Branding)), vervang logo en iconen, wijzig `name` in `wrangler.jsonc` en `package.json`.

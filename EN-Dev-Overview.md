@@ -1,6 +1,6 @@
 # Developer overview
 
-🇳🇱 [[Nederlands|NL-Dev-Overview]]
+🇳🇱 [Nederlands](NL-Dev-Overview)
 
 ## What it is
 A single Vite + React 19 application (PWA) with a Supabase backend (Postgres, Auth, Storage, one Edge Function) and Cloudflare Workers serving the built static files. No separate Node backend.

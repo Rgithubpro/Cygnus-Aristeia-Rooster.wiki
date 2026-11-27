@@ -1,6 +1,6 @@
 # Notifications for students
 
-🇳🇱 [[Nederlands|NL-Student-Notifications]]
+🇳🇱 [Nederlands](NL-Student-Notifications)
 
 ## What you get
 - A reminder **5 minutes before every activity that is yours**, even when the app is closed.
@@ -9,7 +9,7 @@
 Without notifications you can easily miss these. Therefore important news is also posted under **Info**.
 
 ## Turn them on
-1. Install the app first (**required on iPhone/iPad**, see [[Install the app|EN-Install-the-App]]).
+1. Install the app first (**required on iPhone/iPad**, see [Install the app](EN-Install-the-App)).
 2. Log in and choose your name.
 3. Accept **🔔 Meldingen aanzetten?** (**Ja, zet meldingen aan**), or open **⚙️ Instellingen → 🔔 Meldingen → Meldingen aanzetten**.
 4. Allow notifications in the pop-up of your browser/phone.
@@ -31,4 +31,4 @@ Without notifications you can easily miss these. Therefore important news is als
 One name can be linked to several devices; all of them receive the notification.
 
 ## Not working?
-See [[Troubleshooting|EN-Troubleshooting]].
+See [Troubleshooting](EN-Troubleshooting).

@@ -1,6 +1,6 @@
 # Class page (Klaspagina)
 
-🇳🇱 [[Nederlands|NL-Class-Page]]
+🇳🇱 [Nederlands](NL-Class-Page)
 
 Build your own page from blocks. Students see it in the tab **Onze klas** (rename it in the Tabs tab; you must switch the tab on there first).
 

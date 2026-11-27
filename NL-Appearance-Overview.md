@@ -1,6 +1,6 @@
 # Uiterlijk: overzicht
 
-🇬🇧 [[English|EN-Appearance-Overview]]
+🇬🇧 [English](EN-Appearance-Overview)
 
 Bij **Beheer → Uiterlijk** pas je de hele app aan voor je klas. Alles wat je verandert zie je **direct in de hele app**, maar het wordt pas **bewaard (en door je klas gezien)** als je op **Opslaan** drukt.
 
@@ -14,14 +14,14 @@ Bij **Beheer → Uiterlijk** pas je de hele app aan voor je klas. Alles wat je v
 
 | Tab | Wat stel je in | Pagina |
 | --- | --- | --- |
-| **Identiteit** | Bijnaam, slogan, klas-emoji, logo, banner, mascotte, wat de kop toont | [[NL-Appearance-Identity]] |
-| **App-icoon** | Het icoon op het beginscherm | [[NL-Appearance-Identity]] |
-| **Kleuren** | Licht/donker, paletten, eigen kleuren | [[NL-Appearance-Colors-Style]] |
-| **Stijl** | Lettertypes, tekstgrootte, hoeken, ruimte, kopstijl, kaartstijl en -inhoud, starttekst | [[NL-Appearance-Colors-Style]] |
-| **Weergave** | Achtergrondpatroon en sterkte | [[NL-Appearance-Display-Tabs]] |
-| **Decoratie** | Emoji-strook, emoji-regen | [[NL-Appearance-Display-Tabs]] |
-| **Tabs** | Tabs aan/uit, hernoemen, volgorde, starttab | [[NL-Appearance-Display-Tabs]] |
-| **Klaspagina** | Een eigen pagina maken met blokken | [[NL-Class-Page]] |
+| **Identiteit** | Bijnaam, slogan, klas-emoji, logo, banner, mascotte, wat de kop toont | [Uiterlijk: identiteit en app-icoon](NL-Appearance-Identity) |
+| **App-icoon** | Het icoon op het beginscherm | [Uiterlijk: identiteit en app-icoon](NL-Appearance-Identity) |
+| **Kleuren** | Licht/donker, paletten, eigen kleuren | [Uiterlijk: kleuren en stijl](NL-Appearance-Colors-Style) |
+| **Stijl** | Lettertypes, tekstgrootte, hoeken, ruimte, kopstijl, kaartstijl en -inhoud, starttekst | [Uiterlijk: kleuren en stijl](NL-Appearance-Colors-Style) |
+| **Weergave** | Achtergrondpatroon en sterkte | [Uiterlijk: weergave, decoratie en tabs](NL-Appearance-Display-Tabs) |
+| **Decoratie** | Emoji-strook, emoji-regen | [Uiterlijk: weergave, decoratie en tabs](NL-Appearance-Display-Tabs) |
+| **Tabs** | Tabs aan/uit, hernoemen, volgorde, starttab | [Uiterlijk: weergave, decoratie en tabs](NL-Appearance-Display-Tabs) |
+| **Klaspagina** | Een eigen pagina maken met blokken | [Klaspagina](NL-Class-Page) |
 
 Leerlingen kunnen op hun eigen apparaat nog steeds licht/donker en tekstgrootte kiezen; hun keuze wint van de klasstandaard, tenzij ze "Zoals klas" kiezen.
 

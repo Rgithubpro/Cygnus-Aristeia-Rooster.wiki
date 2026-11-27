@@ -1,6 +1,6 @@
 # Uiterlijk: kleuren en stijl
 
-🇬🇧 [[English|EN-Appearance-Colors-Style]]
+🇬🇧 [English](EN-Appearance-Colors-Style)
 
 ## Tab Kleuren
 

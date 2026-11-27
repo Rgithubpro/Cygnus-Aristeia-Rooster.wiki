@@ -1,6 +1,6 @@
 # Appearance: Display, decoration and tabs
 
-🇳🇱 [[Nederlands|NL-Appearance-Display-Tabs]]
+🇳🇱 [Nederlands](NL-Appearance-Display-Tabs)
 
 ## Weergave tab: background pattern
 A pattern behind the page, drawn in your class colors. Patterns: **Geen**, **Stippen**, **Sterren**, **Golven**, **Strepen**, **Ruit**, **Confetti**, **Harten**.
@@ -19,5 +19,5 @@ Controls the tab bar your students see.
 - Give each tab **your own name** (**Naam van ...**).
 - **Omhoog** / **Omlaag** to change the order.
 - **App opent op** chooses the start tab.
-- **Onze klas** is your own page (see [[Class page|EN-Class-Page]]) and is off by default.
-- Root can force the **Stand** tab to show even if you turned it off (see [[EN-Root-Standings]]).
+- **Onze klas** is your own page (see [Class page](EN-Class-Page)) and is off by default.
+- Root can force the **Stand** tab to show even if you turned it off (see [Root: Stand (standings and leagues)](EN-Root-Standings)).

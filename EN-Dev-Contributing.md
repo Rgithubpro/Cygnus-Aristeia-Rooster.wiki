@@ -1,6 +1,6 @@
 # Developer: Contributing
 
-🇳🇱 [[Nederlands|NL-Dev-Contributing]]
+🇳🇱 [Nederlands](NL-Dev-Contributing)
 
 - Node 22, `npm install`, `.env` from `.env.example`.
 - Work on a focused branch; target `development` unless told otherwise.
@@ -13,4 +13,4 @@
 ## Wiki
 - Short, task-based pages; exact Dutch label in **bold**; keep the English and Dutch page in sync (`EN-` and `NL-` pages mirror each other).
 - Update the wiki in the same week as a screen change. Pages that change most: appearance, Root, standings, setup.
-- Link internally as `[[Text|Page-Name]]`.
+- Link internally as `[Text](Page-Name)` (not `[[Text|Page-Name]]`: the pipe breaks inside tables).

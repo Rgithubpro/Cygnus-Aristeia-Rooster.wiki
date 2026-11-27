@@ -1,6 +1,6 @@
 # Woordenlijst Nederlands - Engels
 
-🇬🇧 [[English|EN-Glossary]]
+🇬🇧 [English](EN-Glossary)
 
 | Nederlands | Engels |
 | --- | --- |

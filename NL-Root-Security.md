@@ -1,6 +1,6 @@
 # Root: Veiligheid en 2FA
 
-🇬🇧 [[English|EN-Root-Security]]
+🇬🇧 [English](EN-Root-Security)
 
 ## Tweestapsverificatie (aanbevolen)
 1. **2FA instellen**.
@@ -14,5 +14,5 @@ Met 2FA aan kan niemand Root-functies gebruiken zonder code, ook niet met jouw w
 
 ## Advies
 - Gebruik een lang uniek wachtwoord.
-- Zorg dat je authenticator een back-up heeft. 2FA kwijt? Zie [[NL-Troubleshooting]].
+- Zorg dat je authenticator een back-up heeft. 2FA kwijt? Zie [Problemen oplossen](NL-Troubleshooting).
 - Geef alleen mensen die het nodig hebben een Root-account (`maak_root`).

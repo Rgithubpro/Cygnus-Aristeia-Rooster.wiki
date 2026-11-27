@@ -1,6 +1,6 @@
 # Ontwikkelaars: pushmeldingen en cron
 
-🇬🇧 [[English|EN-Dev-Push]]
+🇬🇧 [English](EN-Dev-Push)
 
 De app gebruikt standaard **Web Push** (VAPID). Werkt in Chrome/Android, Firefox en Safari op iOS (alleen geïnstalleerde app). Firebase is niet nodig.
 

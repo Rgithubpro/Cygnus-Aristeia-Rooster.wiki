@@ -1,10 +1,10 @@
 # Student guide
 
-For students (leerlingen). 🇳🇱 [[Nederlands|NL-Student-Guide]]
+For students (leerlingen). 🇳🇱 [Nederlands](NL-Student-Guide)
 
 ## 1. Log in
 
-1. Open your **class link** (for example `https://your-app/k/4g1`) or scan the **QR code** your mentor gives you. Using the link is best, because the app then gets your class icon when you install it (see [[Install the app|EN-Install-the-App]]).
+1. Open your **class link** (for example `https://your-app/k/4g1`) or scan the **QR code** your mentor gives you. Using the link is best, because the app then gets your class icon when you install it (see [Install the app](EN-Install-the-App)).
 2. If you open the app without a link, choose your class under **Klas** ("Kies je klas").
 3. Type the **student password** (**Wachtwoord**) and press **Inloggen**.
 
@@ -97,4 +97,4 @@ The last loaded data is saved on your device. Without internet you see that data
 
 - Your name is only visible inside your class.
 - All student data is deleted automatically 14 days after the event ends.
-- See [[Security model|EN-Dev-Security]] for the technical details.
+- See [Security model](EN-Dev-Security) for the technical details.

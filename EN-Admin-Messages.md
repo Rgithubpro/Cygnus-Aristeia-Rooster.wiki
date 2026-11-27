@@ -1,6 +1,6 @@
 # Day messages and Info
 
-🇳🇱 [[Nederlands|NL-Admin-Messages]]
+🇳🇱 [Nederlands](NL-Admin-Messages)
 
 Three tools, three purposes:
 
@@ -40,4 +40,4 @@ Students who tap a link get "Externe link, wil je doorgaan naar deze site?" befo
 100 posts per class; 150 pictures per class in total (including logo, banner, mascot and class page pictures).
 
 ### Uploading says it is not on?
-Message: "Uploaden staat nog niet aan. Vraag de organisatie om anonieme logins aan te zetten." Ask Root to enable anonymous sign-ins **and** sign-ups in Supabase ([[EN-Dev-Setup]]).
+Message: "Uploaden staat nog niet aan. Vraag de organisatie om anonieme logins aan te zetten." Ask Root to enable anonymous sign-ins **and** sign-ups in Supabase ([Developer: Setup](EN-Dev-Setup)).

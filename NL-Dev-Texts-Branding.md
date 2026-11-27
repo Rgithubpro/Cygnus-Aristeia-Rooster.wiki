@@ -1,6 +1,6 @@
 # Ontwikkelaars: teksten en huisstijl
 
-🇬🇧 [[English|EN-Dev-Texts-Branding]]
+🇬🇧 [English](EN-Dev-Texts-Branding)
 
 ## Teksten
 Alle zichtbare tekst staat in `src/teksten.js`.

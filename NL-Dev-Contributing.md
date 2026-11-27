@@ -1,6 +1,6 @@
 # Ontwikkelaars: bijdragen
 
-🇬🇧 [[English|EN-Dev-Contributing]]
+🇬🇧 [English](EN-Dev-Contributing)
 
 - Node 22, `npm install`, `.env` uit `.env.example`.
 - Werk op een gerichte branch; richt je op `development` tenzij anders gezegd.
@@ -13,4 +13,4 @@
 ## Wiki
 - Korte, taakgerichte pagina's; het exacte Nederlandse label in **vet**; houd de Engelse en Nederlandse pagina gelijk (`EN-` en `NL-` pagina's spiegelen elkaar).
 - Werk de wiki bij in dezelfde week als een schermwijziging. Pagina's die het vaakst veranderen: uiterlijk, Root, stand, installatie.
-- Interne links: `[[Tekst|Pagina-Naam]]`.
+- Interne links: `[Tekst](Pagina-Naam)` (niet `[[Tekst|Pagina-Naam]]`: het streepje | breekt in tabellen).

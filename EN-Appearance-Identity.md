@@ -1,6 +1,6 @@
 # Appearance: Identity and app icon
 
-🇳🇱 [[Nederlands|NL-Appearance-Identity]]
+🇳🇱 [Nederlands](NL-Appearance-Identity)
 
 ## Identiteit tab
 

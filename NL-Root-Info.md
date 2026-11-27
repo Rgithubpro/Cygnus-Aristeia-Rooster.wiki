@@ -1,6 +1,6 @@
 # Root: Info voor iedereen
 
-🇬🇧 [[English|EN-Root-Info]]
+🇬🇧 [English](EN-Root-Info)
 
 Nieuws dat in het tabblad **Info** van klassen verschijnt.
 

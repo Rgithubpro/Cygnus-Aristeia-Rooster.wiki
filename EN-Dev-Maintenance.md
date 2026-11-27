@@ -1,6 +1,6 @@
 # Developer: Maintenance and upgrades
 
-🇳🇱 [[Nederlands|NL-Dev-Maintenance]]
+🇳🇱 [Nederlands](NL-Dev-Maintenance)
 
 ## Database changes
 - Add a new `migratie-vN.sql`; never edit an applied migration. Keep `setup.sql` in sync for new installs.

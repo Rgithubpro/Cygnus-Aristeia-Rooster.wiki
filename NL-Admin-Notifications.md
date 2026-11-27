@@ -1,6 +1,6 @@
 # Meldingen (beheerder)
 
-🇬🇧 [[English|EN-Admin-Notifications]]
+🇬🇧 [English](EN-Admin-Notifications)
 
 **Beheer → Meldingen.**
 
@@ -14,7 +14,7 @@ Alleen apparaten met meldingen aan ontvangen het. Op iPhone werkt dit alleen voo
 Je kunt alleen naar je eigen klas sturen. Meldingen aan iedereen zijn voor Root.
 
 ## Automatische herinneringen
-Elke leerling met meldingen aan krijgt **5 minuten voor elke eigen activiteit** een herinnering met de titel "Straks: activiteit". Jij hoeft niets in te stellen. Het werkt alleen als de organisatie push en de herinneringstaak heeft ingesteld ([[NL-Dev-Push]]).
+Elke leerling met meldingen aan krijgt **5 minuten voor elke eigen activiteit** een herinnering met de titel "Straks: activiteit". Jij hoeft niets in te stellen. Het werkt alleen als de organisatie push en de herinneringstaak heeft ingesteld ([Ontwikkelaars: pushmeldingen en cron](NL-Dev-Push)).
 
 ## Testen
 Iedereen die is ingelogd kan onder **⚙️ Instellingen → 🔔 Meldingen** op **Stuur een testmelding** drukken om het eigen apparaat te testen.

@@ -1,6 +1,6 @@
 # FAQ
 
-🇳🇱 [[Nederlands|NL-FAQ]]
+🇳🇱 [Nederlands](NL-FAQ)
 
 **Can students see other classes' schedules?** No, only the programme items for everybody.
 
@@ -22,7 +22,7 @@
 
 **Can classes compete in different groups?** Yes, via leagues.
 
-**Can I use this for my own school?** Yes, MIT. See [[EN-Dev-Texts-Branding]] and [[EN-Dev-Deployment]].
+**Can I use this for my own school?** Yes, MIT. See [Developer: Texts and branding](EN-Dev-Texts-Branding) and [Developer: Deployment (Cloudflare Workers)](EN-Dev-Deployment).
 
 **Is there a demo?** `supabase/seed-demo.sql` creates `/k/demo` and `/k/demo2`; remove with `delete from public.klassen where slug in ('demo','demo2');`.
 

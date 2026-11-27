@@ -1,6 +1,6 @@
 # Developer: Database reference
 
-🇳🇱 [[Nederlands|NL-Dev-Database]]
+🇳🇱 [Nederlands](NL-Dev-Database)
 
 ## Principles
 - RLS is on for **every** table; privileges are revoked from `anon` and `authenticated`.

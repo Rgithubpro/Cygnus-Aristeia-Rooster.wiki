@@ -1,6 +1,6 @@
 # Root: Info (global news)
 
-🇳🇱 [[Nederlands|NL-Root-Info]]
+🇳🇱 [Nederlands](NL-Root-Info)
 
 News that appears in the **Info** tab of classes.
 

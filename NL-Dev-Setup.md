@@ -1,6 +1,6 @@
 # Ontwikkelaars: installatie
 
-🇬🇧 [[English|EN-Dev-Setup]]
+🇬🇧 [English](EN-Dev-Setup)
 
 ## 1. Lokaal
 ```bash
@@ -42,4 +42,4 @@ Open `/root`, log in en zet 2FA aan bij **Veiligheid**.
 De installatie maakt de publieke bucket `afbeeldingen` (alleen afbeeldingen, jpeg/png/webp, 5 MB). Uploadrechten per klas worden gecontroleerd door databasefuncties (`mag_uploaden`, `mag_verwijderen`, `upload_toegang`).
 
 ## 7. Volgende stappen
-[[NL-Dev-Push]] (optioneel), [[NL-Dev-Deployment]].
+[Ontwikkelaars: pushmeldingen en cron](NL-Dev-Push) (optioneel), [Ontwikkelaars: uitrollen (Cloudflare Workers)](NL-Dev-Deployment).

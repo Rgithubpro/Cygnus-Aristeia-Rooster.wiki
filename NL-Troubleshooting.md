@@ -1,6 +1,6 @@
 # Problemen oplossen
 
-🇬🇧 [[English|EN-Troubleshooting]]
+🇬🇧 [English](EN-Troubleshooting)
 
 | Probleem | Probeer |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Alle opties voor beheerders
 
-🇬🇧 [[English|EN-Admin-Reference]]
+🇬🇧 [English](EN-Admin-Reference)
 
 Alle opties van een klassenbeheerder in één overzicht.
 
@@ -24,7 +24,7 @@ Alle opties van een klassenbeheerder in één overzicht.
 | | Mascotte staat | Rechtsonder / Linksonder / Uit |
 | | Kop: Logo / Slogan / Naam van de app tonen | aan / uit |
 | App-icoon | Bron | logo / eigen afbeelding |
-| | Passing, marge, zoom, verschuiven X/Y, achtergrondkleur | zie [[NL-Appearance-Identity]] |
+| | Passing, marge, zoom, verschuiven X/Y, achtergrondkleur | zie [Uiterlijk: identiteit en app-icoon](NL-Appearance-Identity) |
 | Kleuren | Modus | Automatisch / Licht / Donker |
 | | Kleurenpalet | 9 paletten + Eigen kleuren |
 | | Hoofdkleur | 8 voorkeuzes / eigen kleur |
@@ -48,7 +48,7 @@ Alle opties van een klassenbeheerder in één overzicht.
 | Klaspagina | Blokken | Kop, Tekst, Afbeelding, Link, Lijst, Scheidingslijn |
 
 ## Limieten
-Zie [[NL-Limits]].
+Zie [Limieten](NL-Limits).
 
 ## Kan een beheerder niet
 Wachtwoorden wijzigen, klassen maken/verwijderen, onderdelen voor iedereen, stand, evenementdatums, limieten, gegevens wissen, aan iedereen sturen. Dat zijn Root-functies.

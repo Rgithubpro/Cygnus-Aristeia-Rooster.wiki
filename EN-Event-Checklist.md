@@ -1,19 +1,19 @@
 # Event timeline and checklist
 
-🇳🇱 [[Nederlands|NL-Event-Checklist]]
+🇳🇱 [Nederlands](NL-Event-Checklist)
 
 ## Weeks before
-- [ ] Supabase and hosting set up ([[EN-Dev-Setup]], [[EN-Dev-Deployment]])
+- [ ] Supabase and hosting set up ([Developer: Setup](EN-Dev-Setup), [Developer: Deployment (Cloudflare Workers)](EN-Dev-Deployment))
 - [ ] Root account created, **2FA on**
-- [ ] Optional: push and reminder job set up and tested ([[EN-Dev-Push]])
+- [ ] Optional: push and reminder job set up and tested ([Developer: Push notifications and cron](EN-Dev-Push))
 - [ ] **Datum dag 1/2** and **Einde evenement** set
 - [ ] Limits checked
 - [ ] Leagues created
 - [ ] Classes created, passwords sent privately to class admins, classes assigned to leagues
 - [ ] Programme items and day messages for everybody
 - [ ] Templates made
-- [ ] Texts and branding checked ([[EN-Dev-Texts-Branding]])
-- [ ] If analytics are used: school privacy approval ([[EN-Dev-Security]])
+- [ ] Texts and branding checked ([Developer: Texts and branding](EN-Dev-Texts-Branding))
+- [ ] If analytics are used: school privacy approval ([Developer: Security model and privacy](EN-Dev-Security))
 - [ ] Demo data removed
 
 ## One week before

@@ -1,6 +1,6 @@
 # Uiterlijk: weergave, decoratie en tabs
 
-🇬🇧 [[English|EN-Appearance-Display-Tabs]]
+🇬🇧 [English](EN-Appearance-Display-Tabs)
 
 ## Tab Weergave: achtergrondpatroon
 Een patroon achter de pagina, getekend in de kleuren van je klas. Patronen: **Geen**, **Stippen**, **Sterren**, **Golven**, **Strepen**, **Ruit**, **Confetti**, **Harten**.
@@ -19,5 +19,5 @@ Bepaalt de tabbalk die je leerlingen zien.
 - Geef elk tabblad **een eigen naam** (**Naam van ...**).
 - **Omhoog** / **Omlaag** voor de volgorde.
 - **App opent op** kiest het starttabblad.
-- **Onze klas** is je eigen pagina (zie [[Klaspagina|NL-Class-Page]]) en staat standaard uit.
-- Root kan het tabblad **Stand** laten tonen ook als jij het uit hebt gezet (zie [[NL-Root-Standings]]).
+- **Onze klas** is je eigen pagina (zie [Klaspagina](NL-Class-Page)) en staat standaard uit.
+- Root kan het tabblad **Stand** laten tonen ook als jij het uit hebt gezet (zie [Root: Stand en leagues](NL-Root-Standings)).

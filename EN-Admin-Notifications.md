@@ -1,6 +1,6 @@
 # Notifications (class admin)
 
-🇳🇱 [[Nederlands|NL-Admin-Notifications]]
+🇳🇱 [Nederlands](NL-Admin-Notifications)
 
 **Beheer → Meldingen.**
 
@@ -14,7 +14,7 @@ Only devices with notifications on receive it. On iPhone this works only for the
 You can only send to your own class. Notifications to everybody are for Root.
 
 ## Automatic reminders
-Every student with notifications on gets a reminder **5 minutes before each of their activities**, titled "Straks: activity". Nothing to configure for you. It works only if the organizers set up push and the reminder job ([[EN-Dev-Push]]).
+Every student with notifications on gets a reminder **5 minutes before each of their activities**, titled "Straks: activity". Nothing to configure for you. It works only if the organizers set up push and the reminder job ([Developer: Push notifications and cron](EN-Dev-Push)).
 
 ## Test
 Every logged-in person can use **Stuur een testmelding** under **⚙️ Instellingen → 🔔 Meldingen** to test their own device.

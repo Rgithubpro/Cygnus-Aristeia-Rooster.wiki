@@ -1,6 +1,6 @@
 # Dagberichten en Info
 
-🇬🇧 [[English|EN-Admin-Messages]]
+🇬🇧 [English](EN-Admin-Messages)
 
 Drie hulpmiddelen, drie doelen:
 
@@ -40,4 +40,4 @@ Leerlingen die op een link tikken krijgen eerst "Externe link, wil je doorgaan n
 100 berichten per klas; 150 afbeeldingen per klas in totaal (inclusief logo, banner, mascotte en afbeeldingen op de klaspagina).
 
 ### Uploaden werkt niet?
-Melding: "Uploaden staat nog niet aan. Vraag de organisatie om anonieme logins aan te zetten." Vraag Root om anonieme logins **en** nieuwe aanmeldingen in Supabase aan te zetten ([[NL-Dev-Setup]]).
+Melding: "Uploaden staat nog niet aan. Vraag de organisatie om anonieme logins aan te zetten." Vraag Root om anonieme logins **en** nieuwe aanmeldingen in Supabase aan te zetten ([Ontwikkelaars: installatie](NL-Dev-Setup)).

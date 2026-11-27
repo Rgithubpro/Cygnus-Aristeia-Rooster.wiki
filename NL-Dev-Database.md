@@ -1,6 +1,6 @@
 # Ontwikkelaars: database
 
-🇬🇧 [[English|EN-Dev-Database]]
+🇬🇧 [English](EN-Dev-Database)
 
 ## Principes
 - RLS staat aan op **elke** tabel; rechten zijn ingetrokken van `anon` en `authenticated`.

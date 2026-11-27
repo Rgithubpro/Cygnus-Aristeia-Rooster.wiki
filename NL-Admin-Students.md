@@ -1,6 +1,6 @@
 # Leerlingen (namenlijst)
 
-🇬🇧 [[English|EN-Admin-Students]]
+🇬🇧 [English](EN-Admin-Students)
 
 **Beheer → Leerlingen.**
 
@@ -23,4 +23,4 @@ Na inloggen zoekt een leerling zijn naam en bevestigt. De naam wordt op het appa
 Root bepaalt het maximum aantal leerlingen per klas (standaard 60).
 
 ## Privacy
-Namen zijn alleen zichtbaar binnen de klas. Alle leerlingen, gekoppelde apparaten, abonnementen en sessies worden 14 dagen na het einde van het evenement automatisch gewist (als de organisatie de einddatum heeft ingesteld en de opruimtaak is geïnstalleerd). Zie [[NL-Root-Settings]].
+Namen zijn alleen zichtbaar binnen de klas. Alle leerlingen, gekoppelde apparaten, abonnementen en sessies worden 14 dagen na het einde van het evenement automatisch gewist (als de organisatie de einddatum heeft ingesteld en de opruimtaak is geïnstalleerd). Zie [Root: Instellingen](NL-Root-Settings).

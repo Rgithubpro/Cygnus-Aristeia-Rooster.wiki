@@ -1,6 +1,6 @@
 # Root: Veiligheid (security and 2FA)
 
-🇳🇱 [[Nederlands|NL-Root-Security]]
+🇳🇱 [Nederlands](NL-Root-Security)
 
 ## Two-factor authentication (recommended)
 1. **2FA instellen**.
@@ -14,5 +14,5 @@ With 2FA on, nobody can use Root functions without the code, even with your pass
 
 ## Advice
 - Use a long unique password.
-- Keep backup access to your authenticator. If you lose 2FA, see [[EN-Troubleshooting]].
+- Keep backup access to your authenticator. If you lose 2FA, see [Troubleshooting](EN-Troubleshooting).
 - Only people who need Root should get a Root account (`maak_root`).

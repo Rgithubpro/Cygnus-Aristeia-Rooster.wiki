@@ -1,6 +1,6 @@
 # Developer: Texts and branding
 
-🇳🇱 [[Nederlands|NL-Dev-Texts-Branding]]
+🇳🇱 [Nederlands](NL-Dev-Texts-Branding)
 
 ## Texts
 All user-visible text lives in `src/teksten.js`.

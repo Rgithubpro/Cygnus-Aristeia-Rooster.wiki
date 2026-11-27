@@ -1,6 +1,6 @@
 # Troubleshooting
 
-🇳🇱 [[Nederlands|NL-Troubleshooting]]
+🇳🇱 [Nederlands](NL-Troubleshooting)
 
 | Problem | Try |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Developer: Updates, PWA and offline
 
-🇳🇱 [[Nederlands|NL-Dev-Updates]]
+🇳🇱 [Nederlands](NL-Dev-Updates)
 
 - **Service worker** (`src/sw.js`, Workbox) precaches the app; `vite-plugin-pwa` generates it.
 - **Update strategy** (`src/update.js`): a new service worker is applied only when nobody is typing and no modal is open (a **Nu vernieuwen** bar shows meanwhile, text "Er is een nieuwe versie van de app"). `/version.json` is checked every 2 minutes; installed apps also check every 30 minutes. If the app stays outdated for several checks, caches are wiped and the app reloads once (at most every 10 minutes).

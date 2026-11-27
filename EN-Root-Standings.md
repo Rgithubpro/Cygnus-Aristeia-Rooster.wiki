@@ -1,6 +1,6 @@
 # Root: Stand (standings and leagues)
 
-🇳🇱 [[Nederlands|NL-Root-Standings]]
+🇳🇱 [Nederlands](NL-Root-Standings)
 
 Classes compete **inside their league**; there are typically about three leagues (for example different school years). Everything is hidden from students until you reveal it, and the database enforces this.
 

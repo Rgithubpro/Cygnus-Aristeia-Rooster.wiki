@@ -1,19 +1,19 @@
 # Tijdlijn en checklist
 
-🇬🇧 [[English|EN-Event-Checklist]]
+🇬🇧 [English](EN-Event-Checklist)
 
 ## Weken van tevoren
-- [ ] Supabase en hosting ingesteld ([[NL-Dev-Setup]], [[NL-Dev-Deployment]])
+- [ ] Supabase en hosting ingesteld ([Ontwikkelaars: installatie](NL-Dev-Setup), [Ontwikkelaars: uitrollen (Cloudflare Workers)](NL-Dev-Deployment))
 - [ ] Root-account gemaakt, **2FA aan**
-- [ ] Optioneel: push en herinneringstaak ingesteld en getest ([[NL-Dev-Push]])
+- [ ] Optioneel: push en herinneringstaak ingesteld en getest ([Ontwikkelaars: pushmeldingen en cron](NL-Dev-Push))
 - [ ] **Datum dag 1/2** en **Einde evenement** ingesteld
 - [ ] Limieten gecontroleerd
 - [ ] Leagues gemaakt
 - [ ] Klassen gemaakt, wachtwoorden privé naar beheerders, klassen aan leagues gekoppeld
 - [ ] Onderdelen en dagberichten voor iedereen
 - [ ] Sjablonen gemaakt
-- [ ] Teksten en huisstijl gecontroleerd ([[NL-Dev-Texts-Branding]])
-- [ ] Bij gebruik van analytics: privacygoedkeuring van de school ([[NL-Dev-Security]])
+- [ ] Teksten en huisstijl gecontroleerd ([Ontwikkelaars: teksten en huisstijl](NL-Dev-Texts-Branding))
+- [ ] Bij gebruik van analytics: privacygoedkeuring van de school ([Ontwikkelaars: beveiligingsmodel en privacy](NL-Dev-Security))
 - [ ] Demo-gegevens verwijderd
 
 ## Een week van tevoren
